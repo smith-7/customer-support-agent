@@ -27,7 +27,7 @@ The application uses a deterministic mock LLM by default. No API key is required
 
 ```bash
 export LLM_PROVIDER=openai
-export OPENAI_API_KEY=your-api-key (please let me know if limited access key is required) 
+export OPENAI_API_KEY=your-api-key
 export OPENAI_MODEL=gpt-6-luna
 python -m app
 ```
